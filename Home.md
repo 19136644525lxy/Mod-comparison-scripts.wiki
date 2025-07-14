@@ -11,7 +11,3 @@
 使用此脚本事先安装好python环境，不然无法使用，在微软商店搜索python即可安装；
 
 Win+R键召唤运行框，输入cmd，输入以下指令：  pip install packaging；
-
-如何运行：
-一、图标无颜色运行方法：运行目录下的run_mod_compare.bat文件即可运行
-二、图标有颜色运行方法：右键脚本目录空白处，点击在终端打开，输入python mod_comparator.py即可运行
